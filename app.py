@@ -10,7 +10,7 @@ with open("model.pkl", "rb") as f:
     model = pickle.load(f)
 
 st.title("Gaming Addiction Risk Predictor")
-st.write("Fill the details below to predict addiction risk level.")
+st.write("Fill the details below to predict addiction risk level")
 
 # -----------------------------
 # Get categorical information
